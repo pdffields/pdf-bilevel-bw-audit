@@ -20,7 +20,7 @@
     "cli",
     "zero-dependency"
   ],
-  "homepage": "https://www.pdffields.com/pdf-to-grayscale",
+  "homepage": "https://www.pdffields.com/convert-pdf-to-black-and-white",
   "repository": {
     "type": "git",
     "url": "https://github.com/pdffields/pdf-bilevel-bw-audit.git"

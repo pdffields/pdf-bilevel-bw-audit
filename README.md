@@ -17,7 +17,7 @@ npm test
 
 ## Browser Tool
 
-Convert PDFs to monochrome or grayscale locally in browser RAM with 0 KB uploaded at [PDFFields PDF to Grayscale](https://www.pdffields.com/pdf-to-grayscale).
+Convert PDFs to monochrome or grayscale locally in browser RAM with 0 KB uploaded at [PDFFields PDF to Grayscale](https://www.pdffields.com/convert-pdf-to-black-and-white).
 
 ## License
 
