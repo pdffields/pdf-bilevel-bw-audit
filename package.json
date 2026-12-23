@@ -1,0 +1,29 @@
+{
+  "name": "pdf-bilevel-bw-audit",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Zero-dependency Node.js CLI to audit PDF images and color spaces for true 1-bit bi-level black-and-white compliance vs 8-bit grayscale or RGB toner bloat.",
+  "bin": {
+    "pdf-bilevel-bw-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "pdf",
+    "black-and-white",
+    "1-bit",
+    "ccitt",
+    "jbig2",
+    "grayscale",
+    "cli",
+    "zero-dependency"
+  ],
+  "homepage": "https://www.pdffields.com/pdf-to-grayscale",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pdffields/pdf-bilevel-bw-audit.git"
+  },
+  "author": "PDFFields <ezra@pdffields.com>"
+}
